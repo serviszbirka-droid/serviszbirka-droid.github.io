@@ -1,10 +1,15 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "app.myinverter",
-    "sha256_cert_fingerprints": [
-      "08:FE:3F:50:93:03:AA:09:1A:8F:E8:D7:2B:02:DA:49:D7:E6:2D:8B:D7:6F:F9:2F:1A:38:37:89:2D:9C:BD:4C"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.myinverter",
+      "sha256_cert_fingerprints": [
+        "76:37:37:5B:7C:FB:18:71:E5:3D:33:E1:74:F2:ED:2A:14:04:AE:D3:B9:6C:D3:F7:17:91:8E:03:EA:18:D7:D9",
+        "08:FE:3F:50:93:03:AA:09:1A:8F:E8:D7:2B:02:DA:49:D7:E6:2D:8B:D7:6F:F9:2F:1A:38:37:89:2D:9C:BD:4C"
+      ]
+    }
   }
-}]
+]
